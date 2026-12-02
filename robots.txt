@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bassonbb89.github.io/baloo-approved/sitemap.xml

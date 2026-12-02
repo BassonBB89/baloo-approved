@@ -1,0 +1,1152 @@
+[
+ {
+  "slug": "esperance-foreshore-beach",
+  "name": "Esperance Foreshore beach (Tanker Jetty east to Straker St)",
+  "town": "esperance",
+  "area": "Esperance town",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Beach east of the Tanker Jetty to Straker St, Castletown",
+  "rule": "mixed",
+  "rule_label": "Off-lead 5–8am and 4–8pm; on-lead otherwise",
+  "rules": [
+   "Off-lead 5am–8am and 4pm–8pm daily; dogs must be on a leash at other times.",
+   "The beach west of the Tanker Jetty to the Port is not a dog exercise area: dogs must be on a lead there, including on grass and footpaths.",
+   "Carry a lead and keep your dog under effective control."
+  ],
+  "facilities": "Free dog-poo bags and bins are provided by the Shire.",
+  "fit": "Dogs must be under effective control at all times.",
+  "summary": "The Shire of Esperance's foreshore dog area runs east of the Tanker Jetty along the beach to Straker St, with set off-lead hours morning and evening.",
+  "sources": [
+   [
+    "Shire of Esperance: Animal exercise areas",
+    "https://www.esperance.wa.gov.au/community/sports-and-recreation/animal-exercise-areas.aspx"
+   ],
+   [
+    "Shire of Esperance: Where can your pups play?",
+    "https://www.esperance.wa.gov.au/news/where-can-your-pups-play/235"
+   ]
+  ],
+  "note": "Council page text is dated 29 Feb 2024; the Shire's news item repeats the same hours. Another travel site gives the east boundary as Chaplin St; we use the Shire's Straker St."
+ },
+ {
+  "slug": "wildcherry-dog-park",
+  "name": "Wildcherry Dog Park",
+  "town": "esperance",
+  "area": "Castletown",
+  "cat": "parks",
+  "type": "Fenced dog park",
+  "access": "26 Maple St, Castletown (just off Wildcherry Ave)",
+  "rule": "off",
+  "rule_label": "Fenced off-lead park, daylight hours",
+  "rules": [
+   "The off-lead area is open during daylight hours only.",
+   "Separate areas for small and large dogs."
+  ],
+  "facilities": "Shelter, seating, a water fountain, natural agility equipment and a sand pit (per Travelnuity). Fenced.",
+  "fit": "Small and large dog areas are separate.",
+  "summary": "A fenced off-lead dog park in Castletown with separate small and large dog areas.",
+  "sources": [
+   [
+    "Shire of Esperance: Animal exercise areas",
+    "https://www.esperance.wa.gov.au/community/sports-and-recreation/animal-exercise-areas.aspx"
+   ],
+   [
+    "Travelnuity: Dog-friendly Esperance (facilities)",
+    "https://www.travelnuity.com/dog-friendly-esperance/"
+   ]
+  ]
+ },
+ {
+  "slug": "greater-sports-ground-esperance",
+  "name": "Greater Sports Ground (Reserve 3287)",
+  "town": "esperance",
+  "area": "Esperance (Brazier and Harbour Roads)",
+  "cat": "parks",
+  "type": "Reserve / ovals",
+  "access": "Ovals next to Brazier Rd and Harbour Rd",
+  "rule": "off",
+  "rule_label": "Off-lead when no organised event is on",
+  "rules": [
+   "Dogs may be exercised off-lead as long as it doesn't clash with an organised function on the reserve.",
+   "Keep your dog under control and carry a lead."
+  ],
+  "facilities": "Not listed by the Shire.",
+  "fit": "Not available during organised events.",
+  "summary": "The Shire lists the Greater Sports Ground ovals as an off-lead exercise reserve, as long as no organised event is on.",
+  "sources": [
+   [
+    "Shire of Esperance: Animal exercise areas",
+    "https://www.esperance.wa.gov.au/community/sports-and-recreation/animal-exercise-areas.aspx"
+   ],
+   [
+    "Shire of Esperance: Where can your pups play?",
+    "https://www.esperance.wa.gov.au/news/where-can-your-pups-play/235"
+   ]
+  ],
+  "note": "The Shire's site lists a Greater Sports Ground redevelopment project, so look for fencing or works signs before you go."
+ },
+ {
+  "slug": "west-beach-esperance",
+  "name": "West Beach",
+  "town": "esperance",
+  "area": "Great Ocean Drive",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "West Beach car parks, Great Ocean Drive",
+  "rule": "mixed",
+  "rule_label": "Off-lead 5–8am and 4–8pm; on-lead otherwise",
+  "rules": [
+   "Dogs are allowed on West Beach and may be off-lead 5–8am and 4–8pm daily.",
+   "On-lead the rest of the day."
+  ],
+  "facilities": "Toilets and showers at the main (western) car park (people facilities).",
+  "fit": "Keep your dog under control, especially near the reef lagoons.",
+  "summary": "A town beach on the Great Ocean Drive where dogs can run off-lead in the early morning and evening.",
+  "sources": [
+   [
+    "Visit Esperance: A guide to Esperance beaches (Nov 2026)",
+    "https://www.visitesperance.com/wp-content/uploads/2026/11/esperance-beaches-guide-content.pdf"
+   ],
+   [
+    "Travelnuity: Dog-friendly Esperance",
+    "https://www.travelnuity.com/dog-friendly-esperance/"
+   ]
+  ],
+  "note": "The Shire's own animal exercise page doesn't list West Beach, so rely on the signs at the car park."
+ },
+ {
+  "slug": "blue-haven-beach",
+  "name": "Blue Haven Beach",
+  "town": "esperance",
+  "area": "Great Ocean Drive",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Blue Haven car park, Twilight Beach Rd / Great Ocean Drive",
+  "rule": "ok",
+  "rule_label": "Listed as dog-friendly: check signs",
+  "rules": [
+   "Listed as dog-friendly by two travel sites.",
+   "The Shire says leash rules apply inside the Esperance town site only, and that most public land outside it (including beaches) is off-lead unless signs say otherwise. We haven't confirmed which side of the boundary this beach is on, so check the signs.",
+   "Dogs are prohibited at Twilight Beach (headland to the rocks east of the surf club) and in national parks."
+  ],
+  "facilities": "Long stair walk down to the beach (per Visit Esperance).",
+  "fit": "Keep your dog under control on the stairs and in the water.",
+  "summary": "One of the western Great Ocean Drive beaches that travel guides list as dog-friendly.",
+  "sources": [
+   [
+    "Travelnuity: Dog-friendly Esperance",
+    "https://www.travelnuity.com/dog-friendly-esperance/"
+   ],
+   [
+    "Western Australian Travel: Dog-friendly beaches Esperance",
+    "https://westernaustraliantravel.com/dog-friendly-beaches-esperance/"
+   ],
+   [
+    "Shire of Esperance: Where can your pups play?",
+    "https://www.esperance.wa.gov.au/news/where-can-your-pups-play/235"
+   ]
+  ]
+ },
+ {
+  "slug": "ten-mile-lagoon",
+  "name": "Ten Mile Lagoon",
+  "town": "esperance",
+  "area": "Great Ocean Drive",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Great Ocean Drive, west of town",
+  "rule": "ok",
+  "rule_label": "Listed as dog-friendly: check signs",
+  "rules": [
+   "Listed as dog-friendly by two travel sites.",
+   "The Shire says most public land outside the town site, including beaches, is off-lead unless signs say otherwise. We haven't confirmed the exact status of this spot, so check the signs.",
+   "Dogs are not allowed in national parks."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Keep your dog under effective control.",
+  "summary": "A calm-water stop on the Great Ocean Drive that travel guides list as dog-friendly.",
+  "sources": [
+   [
+    "Travelnuity: Dog-friendly Esperance",
+    "https://www.travelnuity.com/dog-friendly-esperance/"
+   ],
+   [
+    "Western Australian Travel: Dog-friendly beaches Esperance",
+    "https://westernaustraliantravel.com/dog-friendly-beaches-esperance/"
+   ],
+   [
+    "Shire of Esperance: Where can your pups play?",
+    "https://www.esperance.wa.gov.au/news/where-can-your-pups-play/235"
+   ]
+  ]
+ },
+ {
+  "slug": "eleven-mile-beach",
+  "name": "Eleven Mile Beach",
+  "town": "esperance",
+  "area": "Great Ocean Drive",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Great Ocean Drive, west of town",
+  "rule": "ok",
+  "rule_label": "Listed as dog-friendly: check signs",
+  "rules": [
+   "Listed as dog-friendly by two travel sites.",
+   "The Shire says most public land outside the town site, including beaches, is off-lead unless signs say otherwise. We haven't confirmed the exact status of this spot, so check the signs."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Keep your dog under effective control.",
+  "summary": "A reef-protected beach on the Great Ocean Drive that travel guides list as dog-friendly.",
+  "sources": [
+   [
+    "Western Australian Travel: Dog-friendly beaches Esperance",
+    "https://westernaustraliantravel.com/dog-friendly-beaches-esperance/"
+   ],
+   [
+    "Travelnuity: Dog-friendly Esperance",
+    "https://www.travelnuity.com/dog-friendly-esperance/"
+   ],
+   [
+    "Shire of Esperance: Where can your pups play?",
+    "https://www.esperance.wa.gov.au/news/where-can-your-pups-play/235"
+   ]
+  ]
+ },
+ {
+  "slug": "rac-esperance-holiday-park",
+  "name": "RAC Esperance Holiday Park",
+  "town": "esperance",
+  "area": "Esperance",
+  "cat": "stays",
+  "type": "Holiday park",
+  "access": "Esperance",
+  "rule": "venue",
+  "rule_label": "Dogs on most sites, on lead, max 2",
+  "rules": [
+   "Dogs are allowed on all caravan sites except ensuite sites.",
+   "Dogs must be included in your booking: maximum two dogs per site.",
+   "Dogs must be on a lead and can't be left unsupervised.",
+   "The pool area and camp kitchen are not pet-friendly."
+  ],
+  "facilities": "See the park's pet policy.",
+  "fit": "Max two dogs per site.",
+  "summary": "An RAC holiday park where dogs can stay on most sites, on a lead.",
+  "sources": [
+   [
+    "RAC Parks & Resorts: Esperance caravan park",
+    "https://parksandresorts.rac.com.au/esperance/accommodation-and-sites/caravan-park/"
+   ]
+  ]
+ },
+ {
+  "slug": "esperance-pink-lake-tourist-park",
+  "name": "Esperance Pink Lake Tourist Park",
+  "town": "esperance",
+  "area": "Esperance",
+  "cat": "stays",
+  "type": "Caravan park",
+  "access": "Esperance",
+  "rule": "venue",
+  "rule_label": "Small dogs on sites or pet-friendly cabins; approval needed",
+  "rules": [
+   "Small dogs and pets can stay on sites in your own van or tent, or in the pet-friendly budget cabins.",
+   "Pets are prohibited in all other cabins and units, and in reception, amenities and camp kitchens.",
+   "Pets must be on a lead at all times and never left unattended.",
+   "A maximum number of pets may apply, and pets are not allowed during periods of high occupancy."
+  ],
+  "facilities": "Pet-friendly budget cabin sleeps up to 6.",
+  "fit": "Small dogs; subject to approval.",
+  "summary": "A caravan park that takes small dogs on sites and in its pet-friendly budget cabins, subject to approval.",
+  "sources": [
+   [
+    "Esperance Pink Lake Tourist Park: Pet-friendly accommodation",
+    "https://esperancepinklake.com.au/pet-friendly-caravan-park-esperance/"
+   ]
+  ]
+ },
+ {
+  "slug": "lucky-bay-brewing",
+  "name": "Lucky Bay Brewing",
+  "town": "esperance",
+  "area": "Esperance",
+  "cat": "cafes-breweries",
+  "type": "Brewery",
+  "access": "Esperance",
+  "rule": "venue",
+  "rule_label": "Dogs welcome in outdoor areas, on a lead",
+  "rules": [
+   "The brewery says it is family and pet friendly: dogs are very welcome in the outside areas, on a lead.",
+   "Please be considerate of other patrons and clean up after your dog."
+  ],
+  "facilities": "Large lawn area and a playground for kids (per the brewery).",
+  "fit": "Outdoor areas only, on a lead.",
+  "summary": "An Esperance brewery that says dogs are welcome in its outdoor areas on a lead.",
+  "sources": [
+   [
+    "Lucky Bay Brewing: Visit us",
+    "https://www.luckybaybrewing.com.au/visit-lucky-bay-brewing-esperance/"
+   ],
+   [
+    "Esperance Pink Lake Tourist Park (mentions the brewery)",
+    "https://esperancepinklake.com.au/pet-friendly-caravan-park-esperance/"
+   ]
+  ]
+ },
+ {
+  "slug": "the-quarters-esperance",
+  "name": "The Quarters (Taylor St Quarters)",
+  "town": "esperance",
+  "area": "Esperance waterfront",
+  "cat": "cafes-breweries",
+  "type": "Waterfront restaurant & bar",
+  "access": "1 Taylor St, Esperance",
+  "rule": "venue",
+  "rule_label": "Pet-friendly on the veranda",
+  "rules": [
+   "The venue says it is family-run and pet-friendly out on the veranda.",
+   "Check with the venue about other areas and busy times."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Veranda only (per the venue's own wording).",
+  "summary": "A waterfront restaurant and bar that says it is pet-friendly out on the veranda.",
+  "sources": [
+   [
+    "The Quarters Esperance (venue website)",
+    "https://thequartersesperance.com.au/"
+   ],
+   [
+    "Esperance Pink Lake Tourist Park (mentions the venue)",
+    "https://esperancepinklake.com.au/pet-friendly-caravan-park-esperance/"
+   ]
+  ]
+ },
+ {
+  "slug": "bathers-paradise-caravan-park",
+  "name": "Bathers Paradise Caravan Park",
+  "town": "esperance",
+  "area": "Esperance",
+  "cat": "stays",
+  "type": "Caravan park",
+  "access": "Esperance",
+  "rule": "venue",
+  "rule_label": "Dogs on all sites, on a lead; add pets to your booking",
+  "rules": [
+   "All campsites are pet-friendly.",
+   "Pets must be included in your booking.",
+   "Pets must be on a lead at all times in the park."
+  ],
+  "facilities": "The park says it is a minute's walk to a designated dog and horse exercise beach.",
+  "fit": "Declare pets when booking.",
+  "summary": "A caravan park where every campsite is pet-friendly, with dogs on a lead and added to the booking.",
+  "sources": [
+   [
+    "Bathers Paradise: FAQs",
+    "https://www.bathersparadise.com.au/faqs"
+   ],
+   [
+    "Bathers Paradise: Paradise Pets",
+    "https://www.bathersparadise.com.au/pets"
+   ]
+  ]
+ },
+ {
+  "slug": "surfers-beach-albany",
+  "name": "Surfers Beach (car park to Firth St)",
+  "town": "albany",
+  "area": "Emu Point",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Surfers Beach car park to Firth St, Emu Point",
+  "rule": "off",
+  "rule_label": "Off-lead",
+  "rules": [
+   "Listed as an off-leash beach by Amazing Albany.",
+   "Dogs must stay under control, and signs on site always win."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Under control at all times.",
+  "summary": "An off-leash stretch from the Surfers Beach car park to Firth St at Emu Point.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "emu-point-marina-beach",
+  "name": "Emu Point marina beach (Hunter St to Swarbrick St)",
+  "town": "albany",
+  "area": "Emu Point",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Beach near the marina between Swarbrick St and Hunter St",
+  "rule": "off",
+  "rule_label": "Off-lead where signposted",
+  "rules": [
+   "The City of Albany says dogs are only allowed on the beach near the marina between Swarbrick St and Hunter St.",
+   "Amazing Albany lists the marina side as off-leash where signposted.",
+   "Amazing Albany lists Emu Point beach more generally as an on-leash beach."
+  ],
+  "facilities": "BBQ, picnic and toilet facilities, a playground and a swim jetty at Emu Point (people facilities).",
+  "fit": "Follow the signs.",
+  "summary": "Dogs are only permitted on the marina-side beach at Emu Point, off-lead where signposted.",
+  "sources": [
+   [
+    "City of Albany: Bushland and beaches",
+    "https://www.albany.wa.gov.au/facilities/recreation/bushland-beaches.aspx"
+   ],
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "ledge-beach",
+  "name": "Ledge Beach",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Ledge Beach, Albany",
+  "rule": "off",
+  "rule_label": "Off-lead",
+  "rules": [
+   "Listed as an off-leash beach by Amazing Albany.",
+   "Always check the signs: leash rules vary from beach to beach."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Under control at all times.",
+  "summary": "An off-leash beach on Amazing Albany's dog list.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "cosy-corner",
+  "name": "Cosy Corner",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Cosy Corner, Albany",
+  "rule": "off",
+  "rule_label": "Off-lead",
+  "rules": [
+   "Listed as an off-leash beach by Amazing Albany.",
+   "Always check the signs: leash rules vary from beach to beach."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Under control at all times.",
+  "summary": "An off-leash beach on Amazing Albany's dog list.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "muttonbird-beach",
+  "name": "Muttonbird Beach",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Muttonbird Beach, Albany",
+  "rule": "off",
+  "rule_label": "Off-lead",
+  "rules": [
+   "Listed as an off-leash beach by Amazing Albany.",
+   "Walking the coastal path west into Torndirrup National Park is not allowed with dogs."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Under control at all times.",
+  "summary": "An off-leash beach near the Albany Wind Farm on Amazing Albany's dog list.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "frenchman-bay-albany",
+  "name": "Frenchman Bay (west of the boat ramp)",
+  "town": "albany",
+  "area": "Frenchman Bay",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Frenchman Bay, 25 km south of Albany",
+  "rule": "mixed",
+  "rule_label": "Off-lead west of the boat ramp; on-lead east of it",
+  "rules": [
+   "The City of Albany says dogs are permitted off-leash west of the boat launching area, but must be on a leash in the day-use area and on the beach east of it.",
+   "Amazing Albany lists Frenchman Bay as an on-leash beach, so the two sources differ. Keep your dog on a lead unless you are clearly west of the boat ramp and the signs agree."
+  ],
+  "facilities": "BBQ, picnic and toilets (people facilities). No fires or camping.",
+  "fit": "Follow the signs.",
+  "summary": "Off-lead west of the boat launching area, on-lead east of it, according to the City of Albany.",
+  "sources": [
+   [
+    "City of Albany: Bushland and beaches",
+    "https://www.albany.wa.gov.au/facilities/recreation/bushland-beaches.aspx"
+   ],
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "barrel-farm-albany",
+  "name": "Barrel Farm",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "cafes-breweries",
+  "type": "Brewery",
+  "access": "Albany",
+  "rule": "ok",
+  "rule_label": "Listed as a relaxed outdoor venue: check with the venue",
+  "rules": [
+   "Amazing Albany lists it under 'a locally made brew at a relaxed outdoor venue' in its guide to visiting Albany with a dog.",
+   "Pet policies can change, so check with the venue before you set out."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Outdoor areas; check with the venue.",
+  "summary": "An Albany brewery that Amazing Albany lists as a relaxed outdoor venue for a drink with your dog.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ],
+   [
+    "Barrel Farm (own website)",
+    "https://www.barrelfarm.com.au/"
+   ]
+  ]
+ },
+ {
+  "slug": "dune-beer-co-albany",
+  "name": "Dune Beer Co",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "cafes-breweries",
+  "type": "Brewery",
+  "access": "Albany",
+  "rule": "ok",
+  "rule_label": "Listed as a relaxed outdoor venue: check with the venue",
+  "rules": [
+   "Amazing Albany lists it under 'a locally made brew at a relaxed outdoor venue' in its guide to visiting Albany with a dog.",
+   "Pet policies can change, so check with the venue before you set out."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Outdoor areas; check with the venue.",
+  "summary": "An Albany brewery that Amazing Albany lists as a relaxed outdoor venue for a drink with your dog.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ],
+   [
+    "Dune Beer Co (own website)",
+    "https://www.dunebeerco.com.au/"
+   ]
+  ]
+ },
+ {
+  "slug": "limeburners-giniversity-albany",
+  "name": "Limeburners & Giniversity",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "cafes-breweries",
+  "type": "Distillery & bar",
+  "access": "Albany",
+  "rule": "ok",
+  "rule_label": "Listed as a relaxed outdoor venue: check with the venue",
+  "rules": [
+   "Amazing Albany lists it under 'a locally made brew at a relaxed outdoor venue' in its guide to visiting Albany with a dog.",
+   "Pet policies can change, so check with the venue before you set out."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Outdoor areas; check with the venue.",
+  "summary": "An Albany distillery and bar that Amazing Albany lists as a relaxed outdoor venue for a drink with your dog.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ],
+   [
+    "Great Southern Distilling Company: Limeburners & Giniversity",
+    "https://distillery.com.au/pages/limeburners-and-giniversity-albany"
+   ]
+  ]
+ },
+ {
+  "slug": "wilson-brew-house-albany",
+  "name": "Wilson Brew House",
+  "town": "albany",
+  "area": "Albany",
+  "cat": "cafes-breweries",
+  "type": "Brewery",
+  "access": "72 Stirling Terrace, Albany",
+  "rule": "ok",
+  "rule_label": "Listed as a relaxed outdoor venue: check with the venue",
+  "rules": [
+   "Amazing Albany lists it under 'a locally made brew at a relaxed outdoor venue' in its guide to visiting Albany with a dog.",
+   "Pet policies can change, so check with the venue before you set out."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Outdoor areas; check with the venue.",
+  "summary": "An Albany brewery that Amazing Albany lists as a relaxed outdoor venue for a drink with your dog.",
+  "sources": [
+   [
+    "Amazing Albany: Visiting Albany with a dog",
+    "https://www.amazingalbany.com.au/plan-your-visit/explore-discover/visiting-albany-with-a-dog.aspx"
+   ],
+   [
+    "Wilson Brewing Company (own website)",
+    "https://wilsonbrewing.com.au/"
+   ]
+  ]
+ },
+ {
+  "slug": "peasholm-dog-beach",
+  "name": "Peasholm Dog Beach",
+  "town": "perth",
+  "area": "Scarborough",
+  "cat": "beaches",
+  "type": "Dog beach",
+  "access": "West Coast Hwy, Scarborough WA 6019 (between Floreat and Scarborough Beach)",
+  "rule": "off",
+  "rule_label": "Dog beach: off-lead, under effective control",
+  "rules": [
+   "Listed by the City of Stirling as one of its three dog beaches, off-lead if your dog is under effective control.",
+   "Dogs are prohibited at the other Stirling beaches, including Scarborough Beach sand to the north."
+  ],
+  "facilities": "Toilets, showers, a dog wash area, drinking fountains and animal drink facilities, free floodlit parking (40 bays, not guaranteed).",
+  "fit": "Effective control at all times.",
+  "summary": "A City of Stirling dog beach with a dog wash and drinking points.",
+  "sources": [
+   [
+    "City of Stirling: Dog exercise areas",
+    "https://www.stirling.wa.gov.au/attractions-and-recreation/parks,-beaches-and-playgrounds/dog-parks-and-beaches"
+   ],
+   [
+    "City of Stirling: Peasholm Dog Beach",
+    "https://www.stirling.wa.gov.au/stirling-leisure/venue-and-facility-hire/peasholm-dog-beach"
+   ]
+  ]
+ },
+ {
+  "slug": "hillarys-dog-beach",
+  "name": "Hillarys Dog Beach",
+  "town": "perth",
+  "area": "Hillarys",
+  "cat": "beaches",
+  "type": "Dog beach",
+  "access": "Whitfords Ave, Hillarys",
+  "rule": "off",
+  "rule_label": "Off-lead all year (lead on in car park and paths)",
+  "rules": [
+   "The City of Joondalup says the dog beach is dedicated all year round to exercising dogs, off-lead under effective control.",
+   "Dogs must be on a lead in the car park and on the footpath to and from the beach.",
+   "Don't enter via the Whitford Nodes South car park beach access path or the northern Hillarys Marina groyne.",
+   "Horse Beach (just north) has time-share rules: check the council page."
+  ],
+  "facilities": "Not listed on the council page.",
+  "fit": "Effective control at all times.",
+  "summary": "Perth's best-known dog beach, open all year, with a few access rules.",
+  "sources": [
+   [
+    "City of Joondalup: Animal exercise areas",
+    "https://www.joondalup.wa.gov.au/residents/pets,-animals-and-wildlife/animal-excercise-areas"
+   ]
+  ],
+  "note": "The City has closed the beach temporarily after storms before, so check its site for current status."
+ },
+ {
+  "slug": "swanbourne-beach",
+  "name": "Swanbourne Beach",
+  "town": "perth",
+  "area": "Swanbourne",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Marine Parade, Swanbourne",
+  "rule": "mixed",
+  "rule_label": "Dog exercise area, except by the Swanbourne Beach development",
+  "rules": [
+   "Listed as a dog exercise area by the City of Nedlands.",
+   "Dogs are prohibited on the sand adjacent to the Swanbourne Beach development, between the signed access pathways. Follow the signs on site."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Effective control; dogs also prohibited at the Swanbourne Beach playground.",
+  "summary": "A City of Nedlands dog exercise area with a no-dogs section beside the beach development.",
+  "sources": [
+   [
+    "City of Nedlands: Dog prohibited and dog exercise areas",
+    "https://www.nedlands.wa.gov.au/documents/915/list-of-places-where-dogs-are-prohibited-and-places-that-are-dog-exercise-areas"
+   ]
+  ]
+ },
+ {
+  "slug": "leighton-beach-north",
+  "name": "Leighton Beach (northern 209 m)",
+  "town": "perth",
+  "area": "North Fremantle",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Northern end of Leighton Beach, City of Fremantle boundary with Mosman Park",
+  "rule": "mixed",
+  "rule_label": "Off-lead in the northern 209 m only",
+  "rules": [
+   "Only the northernmost 209 m of the City of Fremantle's coast is a dog exercise area (off-lead).",
+   "Port Beach and the rest of Leighton Beach south of that line are dog-prohibited, on or off lead.",
+   "The area is on-lead during a council-authorised function or sporting event."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Stay inside the signed section.",
+  "summary": "A short off-lead section at the northern end of Leighton Beach. Dogs are banned on the rest.",
+  "sources": [
+   [
+    "City of Fremantle: Dog exercise and prohibited areas map (Aug 2026)",
+    "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/08/CoF-Gov-Dog-Policy-Map-WEB-260821.pdf"
+   ],
+   [
+    "City of Fremantle: Council policy text",
+    "https://www.fremantle.wa.gov.au/wp-content/uploads/2026/04/Draft-amended-Council-Policy-Dog-Exercise-and-Prohibited-Areas.pdf"
+   ]
+  ],
+  "note": "The Fremantle policy changed in 2026. The policy text we read is the April 2026 draft; the August 2026 map is the current one. The dog area is the same in both."
+ },
+ {
+  "slug": "mosman-beach",
+  "name": "Mosman Beach",
+  "town": "perth",
+  "area": "Mosman Park",
+  "cat": "beaches",
+  "type": "Beach",
+  "access": "Mosman Beach, Mosman Park",
+  "rule": "off",
+  "rule_label": "Designated dog exercise area",
+  "rules": [
+   "The Town of Mosman Park says the 600 m beach is a designated dog exercise area.",
+   "The Town is rehabilitating dunes, so keep your dog on the sand and out of the planted areas.",
+   "Dogs are prohibited in car parks and playgrounds."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Effective control; expect surfers.",
+  "summary": "A 600 m designated dog beach between South Cottesloe and Leighton.",
+  "sources": [
+   [
+    "Town of Mosman Park: Mosman Beach",
+    "https://www.mosmanpark.wa.gov.au/live/my-environment/mosman-beach/"
+   ]
+  ]
+ },
+ {
+  "slug": "south-cottesloe-dog-beach",
+  "name": "South Cottesloe dog beach",
+  "town": "perth",
+  "area": "Cottesloe",
+  "cat": "beaches",
+  "type": "Dog beach",
+  "access": "From the small groyne at Beach St south to Mosman Beach",
+  "rule": "off",
+  "rule_label": "Dog beach from the Beach St groyne south",
+  "rules": [
+   "The Town of Cottesloe lists South Cottesloe Beach as a dog beach, from the small groyne at Beach St all the way to Mosman Beach.",
+   "Dogs are prohibited on Cottesloe beaches that aren't a listed dog beach, including the main Cottesloe Beach.",
+   "Car parks and children's playgrounds are excluded from the exercise area."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Effective control; carry a lead.",
+  "summary": "A designated dog beach south of the Beach St groyne in Cottesloe.",
+  "sources": [
+   [
+    "Town of Cottesloe: Dog beaches",
+    "https://www.cottesloe.wa.gov.au/explore-cottesloe/beaches-parks-and-wilderness/beaches/dog-beaches.aspx"
+   ]
+  ]
+ },
+ {
+  "slug": "drift-cafe-margaret-river",
+  "name": "Drift Café",
+  "town": "margaret-river",
+  "area": "Margaret River",
+  "cat": "cafes-breweries",
+  "type": "Café",
+  "access": "Margaret River",
+  "rule": "venue",
+  "rule_label": "Dog-loving café, puppyccinos",
+  "rules": [
+   "The Margaret River Region tourism guide says the café loves dogs and offers complimentary pats from staff.",
+   "Check with the café about where dogs can sit."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Check with the venue.",
+  "summary": "A Margaret River café the regional tourism guide calls dog-loving.",
+  "sources": [
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ],
+  "note": "The tourism guide doesn't mention puppyccinos, so we've dropped that claim from the original plan."
+ },
+ {
+  "slug": "white-elephant-beach-cafe",
+  "name": "The White Elephant Beach Café",
+  "town": "margaret-river",
+  "area": "Gnarabup",
+  "cat": "cafes-breweries",
+  "type": "Café",
+  "access": "Gnarabup",
+  "rule": "venue",
+  "rule_label": "Dogs on the deck, next to the Gnarabup dog beach",
+  "rules": [
+   "The tourism guide says dogs can sit on the deck.",
+   "It's right next to the Gnarabup dog beach: note which sections of the beach are dog-friendly, and follow the walk trail past the café to the dog-friendly side."
+  ],
+  "facilities": "Takeaway coffee for a beach walk.",
+  "fit": "Deck only.",
+  "summary": "A Gnarabup café with a dog-friendly deck next to the dog beach.",
+  "sources": [
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ]
+ },
+ {
+  "slug": "the-hairy-marron",
+  "name": "The Hairy Marron",
+  "town": "margaret-river",
+  "area": "Margaret River",
+  "cat": "cafes-breweries",
+  "type": "Café",
+  "access": "Margaret River (at the start of bushland trails)",
+  "rule": "venue",
+  "rule_label": "Outdoor seating, dog treats at the counter",
+  "rules": [
+   "Plenty of outdoor seating, and dogs can enjoy a treat from the coffee counter (per the tourism guide)."
+  ],
+  "facilities": "Outdoor seating at the start of the walking trails.",
+  "fit": "Outdoor seating.",
+  "summary": "A café at the start of bushland trails with outdoor seating for dogs.",
+  "sources": [
+   [
+    "The Hairy Marron (own website)",
+    "https://www.thehairymarron.com/"
+   ],
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ]
+ },
+ {
+  "slug": "swings-and-roundabouts",
+  "name": "Swings & Roundabouts",
+  "town": "margaret-river",
+  "area": "Yallingup",
+  "cat": "wineries",
+  "type": "Winery & restaurant",
+  "access": "Yallingup",
+  "rule": "venue",
+  "rule_label": "Dogs welcome, on a lead",
+  "rules": [
+   "RAC says all visiting dogs must remain on a lead on the property.",
+   "Dedicated dog drinking station at the entrance, big lawns and undercover areas."
+  ],
+  "facilities": "Dog drinking station, large lawns, undercover areas.",
+  "fit": "On a lead.",
+  "summary": "A Yallingup cellar door and restaurant with a dog drinking station and big lawns. Dogs on a lead.",
+  "sources": [
+   [
+    "RAC: Dog-friendly wineries in the Margaret River region",
+    "https://rac.com.au/travel-touring/info/dog-friendly-wineries-margaret-river-region"
+   ],
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ]
+ },
+ {
+  "slug": "passel-estate",
+  "name": "Passel Estate",
+  "town": "margaret-river",
+  "area": "Cowaramup",
+  "cat": "wineries",
+  "type": "Winery",
+  "access": "Cowaramup",
+  "rule": "venue",
+  "rule_label": "Dogs welcome, on a lead",
+  "rules": [
+   "RAC says Passel Estate welcomes dogs, with one request: keep them on a lead to protect the possum conservation sanctuary next door.",
+   "Water bowls are shared with visiting dogs."
+  ],
+  "facilities": "Water bowls; dog-friendly deck and grassed area.",
+  "fit": "On a lead.",
+  "summary": "A Cowaramup cellar door that welcomes dogs on a lead and shares its water bowls.",
+  "sources": [
+   [
+    "RAC: Dog-friendly wineries in the Margaret River region",
+    "https://rac.com.au/travel-touring/info/dog-friendly-wineries-margaret-river-region"
+   ]
+  ]
+ },
+ {
+  "slug": "clairault-streicker-wines",
+  "name": "Clairault Streicker Wines",
+  "town": "margaret-river",
+  "area": "Wilyabrup",
+  "cat": "wineries",
+  "type": "Winery",
+  "access": "Caves Road, Wilyabrup",
+  "rule": "venue",
+  "rule_label": "Dog-friendly veranda and lawns",
+  "rules": [
+   "The tourism guide describes a spacious dog-friendly veranda and lawns."
+  ],
+  "facilities": "Veranda and lawns.",
+  "fit": "Check with the venue about leads.",
+  "summary": "A Wilyabrup cellar door with a dog-friendly veranda and lawns.",
+  "sources": [
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ]
+ },
+ {
+  "slug": "hippo-lakes-busselton",
+  "name": "Hippo Lakes",
+  "town": "margaret-river",
+  "area": "Busselton",
+  "cat": "cafes-breweries",
+  "type": "Café & farm shop",
+  "access": "Busselton",
+  "rule": "venue",
+  "rule_label": "Dogs can roam the grounds and sit on the veranda",
+  "rules": [
+   "The tourism guide says you can roam the grounds with your dog and sit down on the welcoming veranda."
+  ],
+  "facilities": "Café, farm shop and picnic spots.",
+  "fit": "Check with the venue.",
+  "summary": "A Busselton café and farm shop with grounds you can explore with your dog.",
+  "sources": [
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ]
+ },
+ {
+  "slug": "la-lah-dunsborough",
+  "name": "La Lah",
+  "town": "margaret-river",
+  "area": "Dunsborough",
+  "cat": "cafes-breweries",
+  "type": "Café",
+  "access": "Dunsborough town centre",
+  "rule": "venue",
+  "rule_label": "Dogs welcome in the outdoor seating",
+  "rules": [
+   "The tourism guide says dogs are welcome in the large outdoor seating area, with water bowls and treats."
+  ],
+  "facilities": "Water bowls and treats.",
+  "fit": "Outdoor seating.",
+  "summary": "A Dunsborough café a short walk from the dog-friendly beaches, with dogs welcome outside.",
+  "sources": [
+   [
+    "La Lah (own website)",
+    "https://www.cafelalah.com.au/contact"
+   ],
+   [
+    "Margaret River Region: Guide to dog-friendly touring",
+    "https://www.margaretriver.com/things-to-do/local-recommendations/guide-to-dog-friendly-touring-margaret-river-region/"
+   ]
+  ]
+ },
+ {
+  "slug": "norkal-park",
+  "name": "Norkal Park",
+  "town": "kalgoorlie-boulder",
+  "area": "Kalgoorlie-Boulder",
+  "cat": "parks",
+  "type": "Off-lead park",
+  "access": "Norkal Park, Kalgoorlie-Boulder",
+  "rule": "off",
+  "rule_label": "Designated off-leash zone",
+  "rules": [
+   "The City of Kalgoorlie-Boulder lists Norkal Park as a designated off-leash zone."
+  ],
+  "facilities": "Not listed.",
+  "fit": "Under control at all times.",
+  "summary": "A City-listed off-leash zone close to nearby homes.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ]
+  ],
+  "note": "The original plan gave a Vivian St address. The City's page doesn't, so we've dropped it."
+ },
+ {
+  "slug": "rasmussen-park",
+  "name": "Rasmussen Park",
+  "town": "kalgoorlie-boulder",
+  "area": "Kalgoorlie-Boulder",
+  "cat": "parks",
+  "type": "Off-lead park",
+  "access": "Rasmussen Park, Kalgoorlie-Boulder",
+  "rule": "off",
+  "rule_label": "Off-lead except the children's playground",
+  "rules": [
+   "Off-leash throughout the park except in the children's playground area."
+  ],
+  "facilities": "Not listed.",
+  "fit": "Keep dogs out of the playground area.",
+  "summary": "An off-leash park, other than the children's playground.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ]
+  ]
+ },
+ {
+  "slug": "kalgoorlie-arboretum",
+  "name": "The Arboretum",
+  "town": "kalgoorlie-boulder",
+  "area": "Kalgoorlie-Boulder",
+  "cat": "parks",
+  "type": "Off-lead green space",
+  "access": "The Arboretum, Kalgoorlie-Boulder",
+  "rule": "off",
+  "rule_label": "Designated off-leash area",
+  "rules": [
+   "City-listed dog exercise area: open green space for off-leash exercise."
+  ],
+  "facilities": "Not listed.",
+  "fit": "Under control at all times.",
+  "summary": "A City-listed off-leash green space.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ]
+  ]
+ },
+ {
+  "slug": "edwards-park-kalgoorlie",
+  "name": "Edwards Park",
+  "town": "kalgoorlie-boulder",
+  "area": "Kalgoorlie-Boulder",
+  "cat": "parks",
+  "type": "Fenced dog park",
+  "access": "Edwards Park, Kalgoorlie-Boulder",
+  "rule": "off",
+  "rule_label": "Fully fenced dog park with lighting",
+  "rules": [
+   "The City describes it as a large, fully fenced dog park with lighting, good for evening exercise."
+  ],
+  "facilities": "Fully fenced, lit.",
+  "fit": "Under control at all times.",
+  "summary": "A large, fully fenced and lit dog park.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ]
+  ],
+  "note": "The original plan listed Edwards Park as off-lead 5–8am; the City's page says that rule belongs to Wallace Park."
+ },
+ {
+  "slug": "wallace-park-kalgoorlie",
+  "name": "Wallace Park",
+  "town": "kalgoorlie-boulder",
+  "area": "Kalgoorlie-Boulder",
+  "cat": "parks",
+  "type": "Off-lead park (early morning)",
+  "access": "Wallace Park, Kalgoorlie-Boulder",
+  "rule": "mixed",
+  "rule_label": "Off-lead 5–8am only",
+  "rules": [
+   "Dogs may be off-leash only between 5.00am and 8.00am."
+  ],
+  "facilities": "Not listed.",
+  "fit": "On-lead outside those hours.",
+  "summary": "An early-morning off-lead park, 5am to 8am only.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ]
+  ]
+ },
+ {
+  "slug": "chunky-timber-co",
+  "name": "Chunky Timber Co",
+  "town": "kalgoorlie-boulder",
+  "area": "Boulder",
+  "cat": "things-to-do",
+  "type": "Local business",
+  "access": "Boulder, Kalgoorlie-Boulder",
+  "rule": "venue",
+  "rule_label": "Dogs allowed, including inside",
+  "rules": [
+   "Kalgoorlie Tourism says dogs are allowed at Chunky Timber Co, and notes there are other dogs there.",
+   "The City of Kalgoorlie-Boulder calls it a local, dog-friendly business: expect to meet other visiting pups."
+  ],
+  "facilities": "Not verified.",
+  "fit": "Expect other dogs on site.",
+  "summary": "A Boulder business the City and Kalgoorlie Tourism both list as dog-friendly.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ],
+   [
+    "Kalgoorlie Tourism: Travelling with pets",
+    "https://www.kalgoorlietourism.com/plan/travel-tips-and-maps/travelling-with-pets"
+   ]
+  ]
+ },
+ {
+  "slug": "hannans-north-tourist-mine",
+  "name": "Hannans North Tourist Mine",
+  "town": "kalgoorlie-boulder",
+  "area": "Kalgoorlie",
+  "cat": "things-to-do",
+  "type": "Tourist attraction",
+  "access": "Kalgoorlie",
+  "rule": "venue",
+  "rule_label": "Dog pens available on request",
+  "rules": [
+   "Dogs are welcome at the site, with dog pens available on request.",
+   "You are given a secure padlock or chain for the pen."
+  ],
+  "facilities": "Dog pens (on request).",
+  "fit": "Dogs wait in the pens during exhibits and tours.",
+  "summary": "A Kalgoorlie tourist mine with dog pens you can use while you walk the exhibits or pan for gold.",
+  "sources": [
+   [
+    "City of Kalgoorlie-Boulder: Happy Pets (13 Feb 2026)",
+    "https://www.ckb.wa.gov.au/news/happy-pets-the-best-places-to-go-with-your-dog-in-kalgoorlie-boulder/492"
+   ],
+   [
+    "Kalgoorlie Tourism: Travelling with pets",
+    "https://www.kalgoorlietourism.com/plan/travel-tips-and-maps/travelling-with-pets"
+   ]
+  ],
+  "note": "The City describes pens and padlocks 'if you're heading for a walk around the exhibits'. Confirm with the venue how pens work for tours."
+ }
+]
